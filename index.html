@@ -82,8 +82,18 @@
     <!-- CONTACT -->
     <section id="contact" class="contact">
         <h2>Contact Us</h2>
-        <p>Email: travelwithA@gmail.com</p>
-        <p>Phone: +91 9342001840</p>
+        <p class="contact-desc">Have a question or want to book a trip? Send us a message!</p>
+        
+        <form class="contact-form" action="#" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+        
+        <div class="contact-info">
+            <p>📧 travelwithA@gmail.com | 📞 +91 9342001840</p>
+        </div>
     </section>
 
     <footer>
