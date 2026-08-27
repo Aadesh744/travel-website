@@ -4,6 +4,10 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: "Segoe UI", Arial, sans-serif;
     background: #f2f4f8;
@@ -34,10 +38,13 @@ nav a {
     text-decoration: none;
     color: #333;
     font-weight: 600;
+    transition: color 0.3s ease, transform 0.3s ease;
+    display: inline-block;
 }
 
 nav a:hover {
     color: #0077b6;
+    transform: translateY(-2px);
 }
 
 /* HERO */
@@ -53,9 +60,21 @@ nav a:hover {
     padding-left: 80px;
 }
 
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
 .hero-text {
     color: white;
     max-width: 500px;
+    animation: fadeInDown 1s ease-out;
 }
 
 .hero-text h1 {
@@ -90,6 +109,11 @@ nav a:hover {
     height: 320px;
     object-fit: cover;
     border-radius: 18px;
+    transition: transform 0.4s ease;
+}
+
+.destination img:hover {
+    transform: scale(1.03);
 }
 
 .destination .info {
@@ -98,6 +122,12 @@ nav a:hover {
     border-radius: 18px;
     box-shadow: 0 10px 30px rgba(0,0,0,0.12);
     width: 50%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.destination .info:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.18);
 }
 
 .destination h3 {
@@ -123,6 +153,11 @@ nav a:hover {
     padding: 40px;
     border-radius: 20px;
     box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+    transition: transform 0.3s ease;
+}
+
+.tips-box:hover {
+    transform: scale(1.02);
 }
 
 .tips-box h2 {
